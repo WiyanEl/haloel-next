@@ -4,7 +4,8 @@ import Link from "next/link"
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative md-full md:min-h-[90vh] pt-26 pb-10 md:pt-0 md:pb-0 flex items-center bg-hero">
+    <section id="hero" className="relative md-full md:min-h-[90vh] pt-26 pb-10 md:pt-0 md:pb-0 flex items-center bg-[url('/images/home/bg-light.jpg')] dark:bg-[url('/images/home/bg-dark.jpg')] bg-cover bg-center bg-fixed">
+      <div className="absolute inset-0 bg-[#00000040] backdrop-blur-[11.1px]" />
       <div className="max-w-7xl mx-auto px-6 w-full">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="text-center md:text-left" data-aos="zoom-in">
