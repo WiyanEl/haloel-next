@@ -1,8 +1,11 @@
 'use client'
 
 import Link from "next/link"
+import { useTranslations } from 'next-intl'
 
 export default function Hero() {
+  const t = useTranslations('Hero')
+
   return (
     <section id="hero" className="relative md-full md:min-h-[90vh] pt-26 pb-10 md:pt-0 md:pb-0 flex items-center bg-[url('/images/home/bg-light.jpg')] dark:bg-[url('/images/home/bg-dark.jpg')] bg-cover bg-center bg-fixed">
       <div className="absolute inset-0 bg-[#00000040] backdrop-blur-[11.1px]" />
@@ -10,9 +13,9 @@ export default function Hero() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="text-center md:text-left" data-aos="zoom-in">
             <h1 className="font-sora text-4xl md:text-6xl font-bold mb-4 text-gray-100">Wiyan El</h1>
-            <p className="text-lg md:text-xl text-primary">Fullstack Developer berpengelaman</p>
-            <p className="text-lg md:text-xl text-gray-100">Mengubah ide kompleks menjadi sistem digital</p>
-            <p className="text-lg md:text-xl text-gray-100">yang efisien dan scalable</p>
+            <p className="text-lg md:text-xl text-primary">{t('subtitle-1')}</p>
+            <p className="text-lg md:text-xl text-gray-100">{t('subtitle-2')}</p>
+            <p className="text-lg md:text-xl text-gray-100">{t('subtitle-3')}</p>
             <div className="mt-6 flex gap-2 justify-center md:justify-start">
               <Link href="https://www.tiktok.com/@wiyanbarkah" target="_blank" className="inline-flex items-center justify-center h-11 w-12 rounded-full text-lg font-medium bg-primary text-white hover:bg-white hover:text-primary transition">
                 <i className="pi pi-tiktok"></i>

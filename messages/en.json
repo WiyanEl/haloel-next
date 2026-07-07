@@ -1,0 +1,20 @@
+{
+  "Navbar": {
+    "about": "About Me",
+    "service": "Services",
+    "portfolio": "Portfolio",
+    "testimonial": "Testimonials",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "subtitle-1": "Experienced Full Stack Developer",
+    "subtitle-2": "Transforming complex ideas into digital systems",
+    "subtitle-3": "that are efficient and scalable"
+  },
+  "About": {
+    "title": "Providing digital solutions that make business growth easier",
+    "actionButton": "Free Consultation",
+    "intro": "I am a Fullstack Developer with over {years} of professional experience. I studied at the Indonesian University of Informatics and Business (UNIBI) and work at PT. Transindo Data Perkasa as a Fullstack Developer. I enjoy the process of building, refining, and watching a digital product grow from initial concept to ready-to-use."
+  }
+}

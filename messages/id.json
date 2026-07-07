@@ -1,0 +1,20 @@
+{
+  "Navbar": {
+    "about": "Tentang Saya",
+    "service": "Layanan",
+    "portfolio": "Portofolio",
+    "testimonial": "Testimoni",
+    "blog": "Blog",
+    "contact": "Kontak"
+  },
+  "Hero": {
+    "subtitle-1": "Fullstack Developer berpengelaman",
+    "subtitle-2": "Mengubah ide kompleks menjadi sistem digital",
+    "subtitle-3": "yang efisien dan scalable"
+  },
+  "About": {
+    "title": "Menghadirkan solusi digital yang mempermudah bisnis berkembang",
+    "actionButton": "Konsultasi Gratis",
+    "intro": "Saya adalah seorang Fullstack Developer dengan pengalaman profesional lebih dari {years} tahun. Saya belajar di Universitas Informatika dan Bisnis Indonesia (UNIBI) dan bekerja di PT. Transindo Data Perkasa sebagai Fullstack Developer. Saya menyukai proses membangun, memperbaiki, dan melihat sebuah produk digital tumbuh dari konsep awal hingga siap digunakan."
+  }
+}

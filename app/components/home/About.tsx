@@ -2,8 +2,13 @@
 
 import Link from "next/link"
 import LineSeperator from "../utils/LineSeperator"
+import { useTranslations } from 'next-intl'
+import { useLocale } from "next-intl"
 
 export default function About() {
+  const t = useTranslations('About')
+  const locale = useLocale()
+
   const diffYearsAccurate = (start:string, end = new Date()) => {
     const s = new Date(start);
     const e = new Date(end);
@@ -16,30 +21,76 @@ export default function About() {
       years--;
     }
 
-    return terbilang(years);
+    return locale === "id"
+      ? terbilangId(years)
+      : terbilangEn(years);
   };
 
-  const terbilang = (n:number): string => {
+  const terbilangId = (n: number): string => {
     const angka = [
-      "", "satu", "dua", "tiga", "empat", "lima",
-      "enam", "tujuh", "delapan", "sembilan",
-      "sepuluh", "sebelas"
+      "", "satu", "dua", "tiga", "empat",
+      "lima", "enam", "tujuh", "delapan",
+      "sembilan", "sepuluh", "sebelas"
     ];
 
     n = Math.floor(n);
 
     if (n < 12) return angka[n];
-    if (n < 20) return terbilang(n - 10) + " belas";
+    if (n < 20) return `${terbilangId(n - 10)} belas`;
     if (n < 100)
-      return terbilang(Math.floor(n / 10)) + " puluh " + terbilang(n % 10);
-    if (n < 200) return "seratus " + terbilang(n - 100);
+      return `${terbilangId(Math.floor(n / 10))} puluh ${terbilangId(n % 10)}`.trim();
+    if (n < 200)
+      return `seratus ${terbilangId(n - 100)}`.trim();
     if (n < 1000)
-      return terbilang(Math.floor(n / 100)) + " ratus " + terbilang(n % 100);
-    if (n < 2000) return "seribu " + terbilang(n - 1000);
+      return `${terbilangId(Math.floor(n / 100))} ratus ${terbilangId(n % 100)}`.trim();
+    if (n < 2000)
+      return `seribu ${terbilangId(n - 1000)}`.trim();
     if (n < 1000000)
-      return terbilang(Math.floor(n / 1000)) + " ribu " + terbilang(n % 1000);
+      return `${terbilangId(Math.floor(n / 1000))} ribu ${terbilangId(n % 1000)}`.trim();
 
-    return n.toString(); 
+    return n.toString();
+  };
+
+  const terbilangEn = (n: number): string => {
+    const ones = [
+      "", "one", "two", "three", "four",
+      "five", "six", "seven", "eight",
+      "nine", "ten", "eleven", "twelve",
+      "thirteen", "fourteen", "fifteen",
+      "sixteen", "seventeen", "eighteen", "nineteen"
+    ];
+
+    const tens = [
+      "", "", "twenty", "thirty", "forty",
+      "fifty", "sixty", "seventy", "eighty", "ninety"
+    ];
+
+    n = Math.floor(n);
+
+    if (n < 20) return ones[n];
+
+    if (n < 100) {
+      const ten = tens[Math.floor(n / 10)];
+      const one = ones[n % 10];
+
+      return one ? `${ten}-${one}` : ten;
+    }
+
+    if (n < 1000) {
+      const hundred = `${ones[Math.floor(n / 100)]} hundred`;
+      const rest = n % 100;
+
+      return rest ? `${hundred} ${terbilangEn(rest)}` : hundred;
+    }
+
+    if (n < 1000000) {
+      const thousand = `${terbilangEn(Math.floor(n / 1000))} thousand`;
+      const rest = n % 1000;
+
+      return rest ? `${thousand} ${terbilangEn(rest)}` : thousand;
+    }
+
+    return n.toString();
   };
 
   const services = [
@@ -112,16 +163,18 @@ export default function About() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-0 md:gap-16">
           <div>
             <h2 className="font-sora text-gray-700 dark:text-gray-300 text-2xl md:text-3xl/relaxed font-semibold" data-aos="fade-up">
-              Menghadirkan solusi digital yang mempermudah bisnis berkembang
+              {t('title')}
             </h2>
             <Link href="https://wa.me/62895339947610?text=Halo%2C%20Saya ingin tanya-tanya dulu mengenai pembuatan website.%0ABoleh dibantu untuk penjelasan lebih lanjut?%0ATerima kasih." target="_blank" className="inline-block mt-4 mb-10 rounded-md bg-primary px-4 py-2 text-sm font-medium cursor-pointer text-white hover:bg-blue-600" data-aos="fade-up">
-              Konsultasi Gratis
+              {t('actionButton')}
             </Link>
             <img src="/images/home/banner-about.jpg" alt="Image About" className="rounded-lg shadow-lg w-full" data-aos="fade-up" />
           </div>
           <div className="col-span-2">
             <p className="text-base text-gray-600 dark:text-gray-100 mt-3 md:mt-0" data-aos="fade-up">
-              Saya adalah seorang Fullstack Developer dengan pengalaman profesional lebih dari {diffYearsAccurate("2021-07-18")} tahun. Saya belajar di Universitas Informatika dan Bisnis Indonesia (UNIBI) dan bekerja di PT. Transindo Data Perkasa sebagai Fullstack Developer. Saya menyukai proses membangun, memperbaiki, dan melihat sebuah produk digital tumbuh dari konsep awal hingga siap digunakan.
+              {t('intro', {
+                years: diffYearsAccurate('2021-07-18')
+              })}
             </p>
             {services.map((service, i) => (
               <div key={i} data-aos="fade-up">

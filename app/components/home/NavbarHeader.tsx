@@ -4,12 +4,14 @@ import { useState, useEffect } from "react"
 import Link from "next/link"
 import { ThemeToggleButton } from "../common/ThemeToggleButton"
 import { useScrollSmooth } from "../../hooks/useScrollSmooth"
+import { useTranslations } from 'next-intl'
 
 export default function NavbarHeader() {
   const { handleScrollDown } = useScrollSmooth()
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [showHeader, setShowHeader] = useState(true)
   const [lastScrollY, setLastScrollY] = useState(0)
+  const t = useTranslations('Navbar');
 
   useEffect(() => {
     const handleScroll = () => {
@@ -45,22 +47,22 @@ export default function NavbarHeader() {
 
           <nav className="hidden md:flex items-center space-x-6">
             <Link href="#about" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
-              Tentang Saya
+              {t('about')}
             </Link>
-            <Link href="#about" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
-              Layanan
+            <Link href="#service" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
+              {t('service')}
             </Link>
             <Link href="#portfolio" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
-              Portofolio
+              {t('portfolio')}
             </Link>
             <Link href="#testimonial" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
-              Testimoni
+              {t('testimonial')}
             </Link>
             <Link href="#blog" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-400`} onClick={handleScrollDown}>
-              Blog
+              {t('blog')}
             </Link>
             <Link href="https://wa.me/62895339947610?text=Halo%2C%20Saya ingin tanya-tanya dulu mengenai pembuatan website.%0ABoleh dibantu untuk penjelasan lebih lanjut?%0ATerima kasih." target="_blank" className="ml-4 rounded-md bg-primary px-4 py-2 text-sm font-medium cursor-pointer text-white hover:bg-blue-600">
-              Kontak
+              {t('contact')}
             </Link>
             <ThemeToggleButton />
           </nav>
@@ -91,19 +93,19 @@ export default function NavbarHeader() {
 
             <nav className="flex flex-col space-y-5 px-6 pt-6 text-sm">
               <Link href="#about" className="dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400" onClick={handleScrollDown}>
-                Tentang Saya
+                {t('about')}
               </Link>
-              <Link href="#about" className="dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400" onClick={handleScrollDown}>
-                Layanan
+              <Link href="#service" className="dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400" onClick={handleScrollDown}>
+                {t('service')}
               </Link>
               <Link href="#portfolio" className="dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400" onClick={handleScrollDown}>
-                Portofolio
+                {t('portfolio')}
               </Link>
               <Link href="#testimonial" className="dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400" onClick={handleScrollDown}>
-                Testimoni
+                {t('testimonial')}
               </Link>
               <Link href="#blog" className="dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400" onClick={handleScrollDown}>
-                Blog
+                {t('blog')}
               </Link>
 
               <Link
@@ -111,7 +113,7 @@ export default function NavbarHeader() {
                 target="_blank"
                 className="w-full rounded-md bg-primary px-4 py-2 text-sm font-medium text-white text-center"
               >
-                Kontak
+                {t('contact')}
               </Link>
             </nav>
           </aside>
