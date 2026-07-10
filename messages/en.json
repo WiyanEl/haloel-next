@@ -15,6 +15,107 @@
   "About": {
     "title": "Providing digital solutions that make business growth easier",
     "actionButton": "Free Consultation",
-    "intro": "I am a Fullstack Developer with over {years} of professional experience. I studied at the Indonesian University of Informatics and Business (UNIBI) and work at PT. Transindo Data Perkasa as a Fullstack Developer. I enjoy the process of building, refining, and watching a digital product grow from initial concept to ready-to-use."
+    "intro": "I am a Fullstack Developer with over {years} of professional experience. I studied at the Indonesian University of Informatics and Business (UNIBI) and work at PT. Transindo Data Perkasa as a Fullstack Developer. I enjoy the process of building, refining, and watching a digital product grow from initial concept to ready-to-use.",
+    "services": {
+      "customWebsite": {
+        "title": "Custom Website Development",
+        "desc-1": "Helping create professional websites that effectively communicate a company's value and identity. From <b>landing pages</b> to <b>company profiles</b>, built without limitations on default templates for more flexible and tailored designs.",
+        "desc-2": "Equipped with a <b>contact me</b> feature directly connected to WhatsApp, along with support for <b>domain purchase</b> and <b>web server</b>, ensuring your website is ready to go live with a modern and functional appearance."
+      },
+      "wordpress": {
+        "title": "WordPress Website Development",
+        "desc-1": "Helping create professional websites with <b>WordPress</b>, a popular and easy-to-use platform. Suitable for <b>landing pages</b>, <b>company profiles</b>, <b>blogs</b>, and <b>online stores</b> with ready-to-use themes and plugins.",
+        "desc-2": "I help prepare ready-to-use websites that are easy to manage and can be developed according to business needs."
+      },
+      "webApp": {
+        "title": "Web Application Development",
+        "desc-1": "Helping build <b>web-based</b> applications according to business needs. From <b>data management</b>, <b>company internal applications</b>, to <b>customer service platforms</b>, all can be designed for easy access and use across various devices.",
+        "desc-2": "Built with <b>modern</b> technology and <b>responsive</b> design, web applications can enhance work efficiency while providing a good user experience. I also provide support for <b>hosting</b> and <b>web servers</b> so the application is ready to use at any time."
+      },
+      "development": {
+        "title": "Website & Web Application Development",
+        "desc-1": "Providing services for existing websites and web applications. My focus is on helping to <b>add new features</b>, <b>integrate with other systems</b>, and <b>customize the appearance and functionality</b> to better align with current business needs.",
+        "desc-2": "This service is suitable for those who already have a website or web application, whether developed internally or by third parties, and now want to continue or expand its capabilities. This way, the existing system remains functional while evolving according to the business direction."
+      },
+      "maintenance": {
+        "title": "Maintenance and Support",
+        "desc-1": "Providing <b>support</b> and <b>maintenance</b> services to ensure your website and web applications always run optimally. Starting from <b>routine monitoring</b>, <b>system updates</b>, <b>bug fixes</b>, up to <b>technical assistance</b> when needed.",
+        "desc-2": "With this service, you don't need to worry about technical issues that could hinder operations. I'm here to support you so your website and web applications remain <b>secure</b>, <b>stable</b>, and continue to support your business needs."
+      }
+    }
+  },
+  "WorkingProcess": {
+    "title": "My Work Process",
+    "step-1": {
+      "title": "Step 01",
+      "sub-title": "Analysis",
+      "desc-2": "Understanding business needs, user flow, and system objectives"
+    },
+    "step-2": {
+      "title": "Step 02",
+      "sub-title": "Design",
+      "desc-2": "Designing architecture, database, API, and application structure"
+    },
+    "step-3": {
+      "title": "Step 03",
+      "sub-title": "Development",
+      "desc-2": "Implementing features with efficient and structured code"
+    },
+    "step-4": {
+      "title": "Step 04",
+      "sub-title": "Testing",
+      "desc-2": "Conducting tests to ensure features work properly, securely, and with minimal bugs"
+    },
+    "step-5": {
+      "title": "Step 05",
+      "sub-title": "Deployment",
+      "desc-2": "Deploying the application to the server and monitoring its performance and stability."
+    }
+  },
+  "Portfolio": {
+    "title": "Portfolio",
+    "desc": "Projects I have worked on during my time as a freelancer, including:",
+    "project-1": {
+      "title": "Kredensial Bidan Pelayanan",
+      "desc": "Application for verifying credential applications for healthcare professionals in the field of midwifery. Built using Laravel, NextJS, and PostgreSQL, with UI using Tailwind.",
+      "actionButton": "View Project"
+    },
+    "project-2": {
+      "title": "Somajigals by Shopify",
+      "desc": "Online store for selling fashion products. Built using Shopify, with a custom theme and payment gateway integration.",
+      "actionButton": "View Project"
+    },
+    "project-3": {
+      "title": "Sistem Informasi Manajemen Alat Kesehatan",
+      "desc": "Admin panel for managing healthcare equipment data and sales transactions. Built using Laravel, PostgreSQL, with UI using Bootstrap.",
+      "actionButton": "View Project"
+    },
+    "project-4": {
+      "title": "Sistem Informasi Manajemem Obat",
+      "desc": "Admin panel for managing pharmaceutical data and sales transactions. Built using Laravel, PostgreSQL, with UI using Bootstrap.",
+      "actionButton": "View Project"
+    }
+  },
+  "Testimonial": {
+    "title": "Testimonial",
+    "desc": "Hear what my clients have to say ..."
+  },
+  "Blog": {
+    "title": "Latest Insights",
+    "article-1": {
+      "date": "10 January 2026 - Web Development",
+      "desc": "Tips for Improving Website Performance"
+    },
+    "article-2": {
+      "date": "25 January 2026 - Programming",
+      "desc": "Best Practices for Writing Clean and Maintainable Code"
+    },
+    "article-3": {
+      "date": "13 February 2026 - Web Development",
+      "desc": "How to Choose the Right Framework for Web Development"
+    }
+  },
+  "Footer": {
+    "link-action": "Start Project"
   }
 }

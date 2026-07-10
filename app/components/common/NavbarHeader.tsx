@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import { ThemeToggleButton } from "../common/ThemeToggleButton"
+import { LanguageToggleButton } from "../common/LanguageToggleButton"
 import { useScrollSmooth } from "../../hooks/useScrollSmooth"
 import { useTranslations } from 'next-intl'
 
@@ -37,7 +38,7 @@ export default function NavbarHeader() {
         fixed md:relative top-0 z-50
       `}>
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid h-20 grid-cols-2 items-center">
+        <div className="flex h-20 items-center justify-between">
           <Link href="#hero" onClick={handleScrollDown} className="flex items-center gap-1">
             <img src="/images/logo/logo-icon.svg" alt="Logo HaloEl" className="h-10 w-10" />
             <span className={`text-xl font-sora font-bold tracking-tight text-gray-800 dark:text-gray-100 ${lastScrollY > 0 ? "md:text-gray-800" : ""}`}>
@@ -45,8 +46,8 @@ export default function NavbarHeader() {
             </span>
           </Link>
 
-          <nav className="hidden md:flex items-center space-x-6">
-            <Link href="#about" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
+          <nav className="hidden md:flex items-center gap-6">
+            <Link href="#about" className={`text-sm  dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
               {t('about')}
             </Link>
             <Link href="#service" className={`text-sm dark:text-gray-100 hover:text-blue-500 dark:hover:text-blue-100`} onClick={handleScrollDown}>
@@ -64,10 +65,12 @@ export default function NavbarHeader() {
             <Link href="https://wa.me/62895339947610?text=Halo%2C%20Saya ingin tanya-tanya dulu mengenai pembuatan website.%0ABoleh dibantu untuk penjelasan lebih lanjut?%0ATerima kasih." target="_blank" className="ml-4 rounded-md bg-primary px-4 py-2 text-sm font-medium cursor-pointer text-white hover:bg-blue-600">
               {t('contact')}
             </Link>
+            <LanguageToggleButton />
             <ThemeToggleButton />
           </nav>
 
           <div className="flex items-center justify-end md:hidden">
+            <LanguageToggleButton />
             <ThemeToggleButton />
             <button className="inline-flex items-center justify-end rounded-md p-2 hover:bg-zinc-100 dark:text-gray-400 dark:hover:bg-zinc-800" onClick={() => setIsMenuOpen(!isMenuOpen)}>
               <span className="text-2xl">{isMenuOpen ? "✕" : "☰"}</span>

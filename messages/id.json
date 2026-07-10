@@ -15,6 +15,107 @@
   "About": {
     "title": "Menghadirkan solusi digital yang mempermudah bisnis berkembang",
     "actionButton": "Konsultasi Gratis",
-    "intro": "Saya adalah seorang Fullstack Developer dengan pengalaman profesional lebih dari {years} tahun. Saya belajar di Universitas Informatika dan Bisnis Indonesia (UNIBI) dan bekerja di PT. Transindo Data Perkasa sebagai Fullstack Developer. Saya menyukai proses membangun, memperbaiki, dan melihat sebuah produk digital tumbuh dari konsep awal hingga siap digunakan."
+    "intro": "Saya adalah seorang Fullstack Developer dengan pengalaman profesional lebih dari {years} tahun. Saya belajar di Universitas Informatika dan Bisnis Indonesia (UNIBI) dan bekerja di PT. Transindo Data Perkasa sebagai Fullstack Developer. Saya menyukai proses membangun, memperbaiki, dan melihat sebuah produk digital tumbuh dari konsep awal hingga siap digunakan.",
+    "services": {
+      "customWebsite": {
+        "title": "Pembuatan Website Custom",
+        "desc-1": "Membantu menciptakan website profesional yang mampu menyampaikan nilai dan identitas perusahaan dengan tepat. Mulai dari <b>landing page</b> hingga <b>company profile</b>, dibangun tanpa batasan template bawaan sehingga desain lebih fleksibel dan sesuai kebutuhan.",
+        "desc-2": "Dilengkapi dengan fitur <b>hubungi saya</b> yang langsung terhubung ke WhatsApp, serta dukungan untuk <b>pembelian domain</b> dan <b>web server</b>, website siap online dengan tampilan yang modern dan fungsional."
+      },
+      "wordpress": {
+        "title": "Pembuatan Website WordPress (CMS)",
+        "desc-1": "Membantu menciptakan website profesional dengan <b>WordPress</b>, platform populer yang mudah digunakan. Bisa untuk <b>landing page</b>, <b>company profile</b>, <b>blog</b> hingga <b>toko online</b> dengan dukungan tema dan plugin siap pakai.",
+        "desc-2": "Saya bantu menyiapkan website siap jadi, mudah dikelola sendiri, serta siap dikembangkan sesuai kebutuhan bisnis."
+      },
+      "webApp": {
+        "title": "Pembuatan Aplikasi Web",
+        "desc-1": "Membantu membangun aplikasi berbasis <b>web</b> sesuai dengan kebutuhan bisnis. Dari <b>manajemen data</b>, <b>aplikasi internal perusahaan</b>, hingga <b>layanan untuk pelanggan</b>, semuanya dapat dirancang agar mudah diakses dan digunakan diberbagai perangkat.",
+        "desc-2": "Dibangun dengan teknologi yang <b>modern</b> dan desain yang <b>responsif</b>, aplikasi web mampu meningkatkan efisiensi kerja sekaligus memberikan pengalaman pengguna yang baik. Saya juga menyediakan dukungan untuk <b>hosting</b> dan <b>web server</b> agar aplikasi siap digunakan kapan saja."
+      },
+      "development": {
+        "title": "Pengembangan Website & Aplikasi Web",
+        "desc-1": "Menyediakan layanan untuk website dan aplikasi web yang sudah berjalan. Fokus saya adalah membantu <b>menambahkan fitur baru</b>, <b>melakukan integrasi dengan sistem lain</b>, serta <b>menyesuaikan tampilan dan fungsi</b> agar lebih relevan dengan kebutuhan bisnis saat ini.",
+        "desc-2": "Layanan ini cocok bagi yang sebelumnya sudah memiliki webiste dan aplikasi web, baik hasil pengembangan internal maupun pihak ketiga, dan kini ingin melanjutkan atau memperluas kemampuannya. Dengan begitu, sistem yang ada tetap terjaga keberlanjutannya sekaligus berkembang sesuai dengan arah bisnis."
+      },
+      "maintenance": {
+        "title": "Pemeliharaan dan Dukungan",
+        "desc-1": "Menyediakan layanan <b>support</b> dan <b>maintenance</b> untuk memastikan website serta aplikasi web selalu <b>berjalan optimal</b>. Mulai dari <b>pemantauan rutin</b>, <b>update sistem</b>, <b>perbaikan bug</b>, hingga <b>bantuan teknis</b> saat dibutuhkan.",
+        "desc-2": "Dengan adanya layanan ini, tidak perlu khawatir lagi tentang masalah teknis yang bisa menghambat operasional. Saya siap mendampingi agar website dan aplikasi web tetap <b>aman</b>, <b>stabil</b>, dan terus mendukung kebutuhan bisnis."
+      }
+    }
+  },
+  "WorkingProcess": {
+    "title": "Proses Kerja Saya",
+    "step-1": {
+      "title": "Step 01",
+      "sub-title": "Analisis",
+      "desc-2": "Memahami kebutuhan bisnis, user flow, dan tujuan sistem"
+    },
+    "step-2": {
+      "title": "Step 02",
+      "sub-title": "Desain",
+      "desc-2": "Mendesain arstitektur, database, API, dan struktur aplikasi"
+    },
+    "step-3": {
+      "title": "Step 03",
+      "sub-title": "Pengembangan",
+      "desc-2": "Mengimplementasi fitur dengan kode yang efisien dan terstruktur"
+    },
+    "step-4": {
+      "title": "Step 04",
+      "sub-title": "Pengujian",
+      "desc-2": "Melakukan testing untuk memastikan fitur berjalan baik, aman, dan minim bug"
+    },
+    "step-5": {
+      "title": "Step 05",
+      "sub-title": "Penyebaran",
+      "desc-2": "Deploy aplikasi ke server serta monitor performa dan stabilitas sistem."
+    }
+  },
+  "Portfolio": {
+    "title": "Portofolio",
+    "desc": "Proyek yang pernah saya kerjakan selama menjadi freelancer, diantaranya:",
+    "project-1": {
+      "title": "Kredensial Bidan Pelayanan",
+      "desc": "Aplikasi verifikasi pengajuan kredensial untuk tenaga kesehatan di bidang kebidanan. Dibangun menggunakan Laravel, NextJS, dan PostgreSQL, dengan UI menggunakan Tailwind.",
+      "actionButton": "Lihat Proyek"
+    },
+    "project-2": {
+      "title": "Somajigals by Shopify",
+      "desc": "Toko online untuk menjual produk fashion. Dibangun menggunakan Shopify, dengan custom theme dan integrasi payment gateway.",
+      "actionButton": "Lihat Proyek"
+    },
+    "project-3": {
+      "title": "Sistem Informasi Manajemen Alat Kesehatan",
+      "desc": "Admin panel untuk mengelola data alat kesehatan dan transaksi penjualan. Dibangun menggunakan Laravel, PostgreSQL, dengan UI menggunakan Bootstrap.",
+      "actionButton": "Lihat Proyek"
+    },
+    "project-4": {
+      "title": "Sistem Informasi Manajemem Obat",
+      "desc": "Admin panel untuk mengelola data obat dan transaksi penjualan. Dibangun menggunakan Laravel, PostgreSQL, dengan UI menggunakan Bootstrap.",
+      "actionButton": "Lihat Proyek"
+    }
+  },
+  "Testimonial": {
+    "title": "Testimonial",
+    "desc": "Dengar apa yang dikatakan klien saya ..."
+  },
+  "Blog": {
+    "title": "Wawasan Terbaru",
+    "article-1": {
+      "date": "10 Januari 2026 - Web Development",
+      "desc": "Tips Meningkatkan Performa Website agar Lebih Cepat"
+    },
+    "article-2": {
+      "date": "25 Januari 2026 - Programming",
+      "desc": "Praktik Terbaik dalam Menulis Kode yang Bersih dan Mudah Dipelihara"
+    },
+    "article-3": {
+      "date": "13 Februari 2026 - Web Development",
+      "desc": "Cara Memilih Framework yang Tepat untuk Pengembangan Web"
+    }
+  },
+  "Footer": {
+    "link-action": "Mulai Proyek"
   }
 }

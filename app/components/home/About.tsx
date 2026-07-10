@@ -2,12 +2,18 @@
 
 import Link from "next/link"
 import LineSeperator from "../utils/LineSeperator"
-import { useTranslations } from 'next-intl'
-import { useLocale } from "next-intl"
+import { useTranslations, useLocale } from 'next-intl'
 
 export default function About() {
   const t = useTranslations('About')
   const locale = useLocale()
+  const serviceKeys = [
+  "customWebsite",
+  "wordpress",
+  "webApp",
+  "development",
+  "maintenance",
+] as const
 
   const diffYearsAccurate = (start:string, end = new Date()) => {
     const s = new Date(start);
@@ -93,69 +99,18 @@ export default function About() {
     return n.toString();
   };
 
-  const services = [
-    {
-      title: "Pembuatan Website Custom",
-      href: "javascript:void(0)",
-      desc: [
-        <>
-          Membantu menciptakan website profesional yang mampu menyampaikan nilai dan identitas perusahaan dengan tepat.
-          Mulai dari <b>landing page</b> hingga <b>company profile</b>, dibangun tanpa batasan template bawaan sehingga desain lebih fleksibel dan sesuai kebutuhan.
-        </>,
-        <>
-          Dilengkapi dengan fitur <b>hubungi saya</b> yang langsung terhubung ke WhatsApp, serta dukungan untuk <b>pembelian domain</b> dan <b>web server</b>, website siap online dengan tampilan yang modern dan fungsional.
-        </>
-      ]
-    },
-    {
-      title: "Pembuatan Website WordPress (CMS)",
-      href: "javascript:void(0)",
-      desc: [
-        <>
-          Membantu menciptakan website profesional dengan <b>WordPress</b>, platform populer yang mudah digunakan. Bisa untuk <b>landing page</b>, <b>company profile</b>, <b>blog</b> hingga <b>toko online</b> dengan dukungan tema dan plugin siap pakai.
-        </>,
-        <>
-          Saya bantu menyiapkan website siap jadi, mudah dikelola sendiri, serta siap dikembangkan sesuai kebutuhan bisnis.
-        </>
-      ]
-    },
-    {
-      title: "Pembuatan Aplikasi Web",
-      href: "javascript:void(0)",
-      desc: [
-        <>
-          Membantu membangun aplikasi berbasis <b>web</b> sesuai dengan kebutuhan bisnis. Dari <b>manajemen data</b>, <b>aplikasi internal perusahaan</b>, hingga <b>layanan untuk pelanggan</b>, semuanya dapat dirancang agar mudah diakses dan digunakan diberbagai perangkat.
-        </>,
-        <>
-          Dibangun dengan teknologi yang <b>modern</b> dan desain yang <b>responsif</b>, aplikasi web mampu meningkatkan efisiensi kerja sekaligus memberikan pengalaman pengguna yang baik. Saya juga menyediakan dukungan untuk <b>hosting</b> dan <b>web server</b> agar aplikasi siap digunakan kapan saja.
-        </>
-      ]
-    },
-    {
-      title: "Pengembangan Website & Aplikasi Web",
-      href: "javascript:void(0)",
-      desc: [
-        <>
-          Menyediakan layanan untuk website dan aplikasi web yang sudah berjalan. Fokus saya adalah membantu <b>menambahkan fitur baru</b>, <b>melakukan integrasi dengan sistem lain</b>, serta <b>menyesuaikan tampilan dan fungsi</b> agar lebih relevan dengan kebutuhan bisnis saat ini.
-        </>,
-        <>
-          Layanan ini cocok bagi yang sebelumnya sudah memiliki webiste dan aplikasi web, baik hasil pengembangan internal maupun pihak ketiga, dan kini ingin melanjutkan atau memperluas kemampuannya. Dengan begitu, sistem yang ada tetap terjaga keberlanjutannya sekaligus berkembang sesuai dengan arah bisnis.
-        </>
-      ]
-    },
-    {
-      title: "Pemeliharaan dan Dukungan",
-      href: "javascript:void(0)",
-      desc: [
-        <>
-          Menyediakan layanan <b>support</b> dan <b>maintenance</b> untuk memastikan website serta aplikasi web selalu <b>berjalan optimal</b>. Mulai dari <b>pemantauan rutin</b>, <b>update sistem</b>, <b>perbaikan bug</b>, hingga <b>bantuan teknis</b> saat dibutuhkan.
-        </>,
-        <>
-          Dengan adanya layanan ini, tidak perlu khawatir lagi tentang masalah teknis yang bisa menghambat operasional. Saya siap mendampingi agar website dan aplikasi web tetap <b>aman</b>, <b>stabil</b>, dan terus mendukung kebutuhan bisnis.
-        </>
-      ]
-    }
-  ]
+  const services = serviceKeys.map((key) => ({
+    title: t(`services.${key}.title`),
+    href: "javascript:void(0)",
+    desc: [
+      t.rich(`services.${key}.desc-1`, {
+        b: (chunks) => <b>{chunks}</b>,
+      }),
+      t.rich(`services.${key}.desc-2`, {
+        b: (chunks) => <b>{chunks}</b>,
+      }),
+    ],
+  }))
 
   return (
     <section id="about" className="relative md-full py-8 md:py-20 bg-white dark:bg-gray-900">

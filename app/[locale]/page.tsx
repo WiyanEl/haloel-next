@@ -2,7 +2,7 @@
 
 import { useEffect } from "react"
 import AOS from "aos"
-import NavbarHeader from "@/app/components/home/NavbarHeader"
+import NavbarHeader from "@/app/components/common/NavbarHeader"
 import Hero from "@/app/components/home/Hero"
 import RunningImageBar from "@/app/components/home/RunningImageBar"
 import About from "@/app/components/home/About"

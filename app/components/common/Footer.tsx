@@ -3,9 +3,11 @@
 import Link from "next/link"
 import { useScrollSmooth } from "../../hooks/useScrollSmooth"
 import LineSeperator from "../utils/LineSeperator"
+import { useTranslations } from 'next-intl'
 
 export default function Footer() {
   const { handleScrollDown } = useScrollSmooth()
+  const t = useTranslations('Footer')
 
   return (
     <footer id="footer" className="relative md-full py-8 md:py-20 bg-gray-900 ">
@@ -18,7 +20,7 @@ export default function Footer() {
         </Link>
         <h2 className="font-sora text-2xl md:text-5xl text-gray-100 my-4 md:my-8">Turn your brand into great one.</h2>
         <Link href="https://wa.me/62895339947610?text=Halo%2C%20Saya ingin tanya-tanya dulu mengenai pembuatan website.%0ABoleh dibantu untuk penjelasan lebih lanjut?%0ATerima kasih." target="_blank" className="text-primary text-base font-semibold underline">
-          Mulai Proyek
+          {t('link-action')}
         </Link>
         <div className="mt-8 md:mt-12 flex gap-2 flex-col">
           <Link href="https://www.tiktok.com/@wiyanbarkah" target="_blank" className="text-base text-gray-100 cursor-pointer">
